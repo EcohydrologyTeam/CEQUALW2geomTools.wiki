@@ -20,5 +20,6 @@ To install QGIS on a computer with Windows navigate to the directory where the s
 To open QGIS go to the Windows search bar and type "qgis". The Window search results should locate any installed versions of QGIS. Click on the QGIS icon to launch the program. The QGIS application interface should now be open on your computer.
 
 
+
 Congratulations, you have successfully downloaded, installed, and opened QGIS on your Windows computer.
 
