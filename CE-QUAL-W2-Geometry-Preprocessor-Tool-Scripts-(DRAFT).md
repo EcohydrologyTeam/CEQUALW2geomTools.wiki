@@ -5,7 +5,7 @@ A draft version of the CE-QUAL-W2 Geometry Preprocessor Tool scripts is provided
 The link below is a zip file containing the four draft QGIS python scripts and example input files for testing. Please save and unzip this zip file to a local drive/network location:
 [DRAFT CE-QUAL-W2 Geometry Preprocessor Tool Scripts](https://github.com/LimnoTech/CEQUALW2geomTools/commit/376e80fbb19065f6e37d894d9d3bfa99481f7267)
 
-Contents of zip file:
+Contents of Zip File:
 * create_polygons.py
 * split_polygon.py
 * convex_check.py
