@@ -1,5 +1,5 @@
 ### **CE-QUAL-W2 Geometry Preprocessor Tool Scripts (DRAFT)**
-A draft version of the CE-QUAL-W2 Geometry Preprocessor Tool scripts are provided here for testing purposes. Please note that in these draft scripts some hardcoded file paths to inputs files will need to be changed so that scripts can function as intended.
+A draft version of the CE-QUAL-W2 Geometry Preprocessor Tool scripts is provided here for testing purposes. Please note that in these draft scripts, some hardcoded file paths to inputs files will need to be changed so that scripts can function as intended.
 
 ### **Download Zip File of DRAFT Scripts**
 The link below is a zip file containing the four draft QGIS python scripts and example input files for testing. Please save and unzip this zip file to a local drive/network location:
@@ -28,7 +28,7 @@ The following instructions will execute the DRAFT CE-QUAL-W2 geometry preprocess
 * The scripts “convex_check.py” and “centerline_check.py” can be executed in the same way as the previous scripts, but hardcoded file path names will need to be changed.
 * To visualize the additional fields in the convex and centerline checking scripts, please right-click on the last layer the script generated, which is "Calculated", and select "Properties..."
   * Click "Symbology"
-  * From the pull-down list at the top of the "Symbology" window select "Categorized"
+  * From the pull-down list at the top of the "Symbology" window, select "Categorized"
   * From the "Value" pull-down list, select "Is_Convex" or "Is_CL_In", based on which tool was run
   * Click "Classify" and change "Symbol" color above, if desired
   * Click "OK"
