@@ -28,7 +28,7 @@ The following instructions will execute the DRAFT CE-QUAL-W2 geometry preprocess
 * The scripts “convex_check.py” and “centerline_check.py” can be executed in the same way as the previous scripts, but hardcoded file path names will need to be changed.
 * To visualize the additional fields in the convex and centerline checking scripts, please right-click on the last layer the script generated, which is "Calculated", and select "Properties..."
   * Click "Symbology"
-  * From the pull-down list at the top of the "Symbology" window select "Catergorized"
+  * From the pull-down list at the top of the "Symbology" window select "Categorized"
   * From the "Value" pull-down list, select "Is_Convex" or "Is_CL_In", based on which tool was run
   * Click "Classify" and change "Symbol" color above, if desired
   * Click "OK"
