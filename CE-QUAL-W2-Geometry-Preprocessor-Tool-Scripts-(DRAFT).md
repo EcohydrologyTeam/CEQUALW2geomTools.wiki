@@ -1,4 +1,4 @@
-### **CE-QUAL-W2 Geometry Preprocessor Tool Scripts (DRAFT)**
+### **CE-QUAL-W2 Geometry Preprocessor Tool Scripts (DRAFT) [This page is outdated]**
 A draft version of the CE-QUAL-W2 Geometry Preprocessor Tool scripts is provided here for testing purposes. Please note that in these draft scripts, some hardcoded file paths to inputs files will need to be changed so that scripts can function as intended.
 
 ### **Download Zip File of DRAFT Scripts**
