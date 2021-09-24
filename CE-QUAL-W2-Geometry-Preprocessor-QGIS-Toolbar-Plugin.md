@@ -38,11 +38,11 @@ The preprocessing tools developed within this plugin are intended to create GIS 
 ### **Current Limitations**
 Below is a list of the known limitations with this plugin
 
-## General ##
+#### General ####
 The toolbar currently does not handle stream branches.  However, a branched network could be accommodated by treating each reach individually.
 
-## Splitting Polygons ##
+#### Splitting Polygons ####
 The tool to split polygons will split any selected polygon in half, while maintaining transects that are perpendicular to the stream centerline, and will maintain the same specified width of the original polygon layer.  While this works in the vast majority of cases, in situations where there are extreme bends in the river, the transect lines may cross if the width is maintained.  This results in inappropriate polygon creation.  Care should be made to limit the use of the splitting tool in these circumstances, and manual manipulation of the layers may be required.
 
-## Interacting with External Plugin ##
+#### Interacting with External Plugin ####
 As noted above, the shapefiles that this plugin creates are intended to be compatible with the external plugin "CE-QUAL-W2_Bathymetry", which computes volumes and generates bathymetry text files.  The external plugin documentation should be referenced to ensure that an appropriate DEM is used and the resulting files should be inspected to ensure the SEGMENT IDs correspond to the appropriate location in the map.
